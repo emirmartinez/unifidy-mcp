@@ -4,6 +4,11 @@
   "title": "Unifidy",
   "description": "AI phone receptionist and outbound AI calling in English, Spanish, or bilingual English/Spanish.",
   "websiteUrl": "https://unifidy.com/mcp",
+  "repository": {
+    "url": "https://github.com/emirmartinez/unifidy-mcp",
+    "source": "github",
+    "id": "1511904537"
+  },
   "version": "1.0.0",
   "remotes": [
     {
