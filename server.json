@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.unifidy/unifidy",
+  "title": "Unifidy",
+  "description": "AI phone receptionist and outbound AI calling in English, Spanish, or bilingual English/Spanish.",
+  "websiteUrl": "https://unifidy.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.unifidy.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <Unifidy API key>. Create a key (prefix unf_) in the Unifidy dashboard under Settings, API Keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

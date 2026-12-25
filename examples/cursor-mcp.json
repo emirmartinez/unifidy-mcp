@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "unifidy": {
+      "url": "https://app.unifidy.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:UNIFIDY_API_KEY}"
+      }
+    }
+  }
+}
